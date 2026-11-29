@@ -18,7 +18,7 @@ mongodb_host: mongodb-{{ env }}.vibelearning.online
 redis_host: redis-{{ env }}.vibelearning.online
 mysql_host: mysql-{{ env }}.vibelearning.online
 rabbitmq_host: rabbitmq-{{ env }}.vibelearning.online
-catalogue_host: catalog-{{ env }}ue.vibelearning.online
+catalogue_host: catalog-{{ env }}.vibelearning.online
 user_host: user-{{ env }}.vibelearning.online
 cart_host: cart-{{ env }}.vibelearning.online
 dispatch_host: dispatch-{{ env }}.vibelearning.online
