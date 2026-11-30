@@ -12,16 +12,28 @@
 # shipping_db_user: "{{ vault_shipping_db_user }}"
 # shipping_db_password: "{{ vault_shipping_db_password }}"
 
+mysql_root_password: RoboShop@1
+rabbitmq_user: roboshop
+rabbitmq_password: roboshop123
+shipping_db_user: shipping
+shipping_db_password: RoboShop@1
 
 
+
+domain: vibelearning.online
 mongodb_host: mongodb-{{ env }}.vibelearning.online
 redis_host: redis-{{ env }}.vibelearning.online
 mysql_host: mysql-{{ env }}.vibelearning.online
 rabbitmq_host: rabbitmq-{{ env }}.vibelearning.online
-catalogue_host: catalogue-{{ env }}.vibelearning.online
-user_host: user-{{ env }}.vibelearning.online
-cart_host: cart-{{ env }}.vibelearning.online
-dispatch_host: dispatch-{{ env }}.vibelearning.online
-shipping_host: shipping-{{ env }}.vibelearning.online
-payment_host: payment-{{ env }}.vibelearning.online
+catalogue_host: catalogue.backend-alb-{{ env }}.vibelearning.online
+user_host: user.backend-alb-{{ env }}.vibelearning.online
+cart_host: cart.backend-alb-{{ env }}.vibelearning.online
+shipping_host: shipping.backend-alb-{{ env }}.vibelearning.online
+payment_host: payment.backend-alb-{{ env }}.vibelearning.online
+# catalogue_host: catalogue-{{ env }}.vibelearning.online
+# user_host: user-{{ env }}.vibelearning.online
+# cart_host: cart-{{ env }}.vibelearning.online
+# dispatch_host: dispatch-{{ env }}.vibelearning.online
+# shipping_host: shipping-{{ env }}.vibelearning.online
+# payment_host: payment-{{ env }}.vibelearning.online
 
